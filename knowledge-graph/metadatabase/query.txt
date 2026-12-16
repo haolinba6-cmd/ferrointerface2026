@@ -1,1 +1,4 @@
 
+TITLE-ABS-KEY ( ( ferroelectric* OR "ferroelectric material*" OR "ferroelectric ceramic*" OR "ferroelectric thin film*" OR "ferroelectric film*" OR "ferroelectric oxide*" OR "ferroelectric device*" ) AND ( "interface engineering" OR "grain boundary engineering" OR ( ( interface* OR "grain boundary" OR "grain boundaries" OR "domain wall*" OR "domain boundary" OR "phase boundary" OR "phase boundaries" ) AND ( engineer* OR design* OR tailor* OR optimi* OR control* OR modif* OR manipulat* OR regulat* OR tun* OR fabricat* OR "defect engineering" ) ) ) ) AND PUBYEAR > 2010
+
+7,708 results
