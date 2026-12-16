@@ -1,2 +1,3 @@
 S.N.,domain,query,remarks
 1,microstructure,"Expert in GB/IE of Pb-free ferroelectric dielectrics (energy storage, NOT batteries/dendrites/electrolytes). Focus: MICROSTRUCTURE — grain-boundary geometry ,  grain size, domain-wall width, polarization response. ",
+2,Phase-Field Variables,"Expert in Pb-free ferroelectric dielectric modeling (energy storage, NOT batteries). Focus: PHASE-FIELD VARIABLES — order parameters (eta/phi), Landau-Devonshire free energy, gradient energy, Young's modulus, Poisson's ratio, permittivity, ionic conductivity, electrostrictive eigenstrain; materials BNT-BT, KNN, BaTiO3, SrTiO3. List 10 papers (2015+): title, authors, year, venue, DOI, 1-line note on which variable it advances. Exclude Li-metal/dendrite/solid-electrolyte."
